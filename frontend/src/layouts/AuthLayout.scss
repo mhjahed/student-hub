@@ -1,0 +1,129 @@
+.auth-layout {
+  display: flex;
+  min-height: 100vh;
+
+  &__brand {
+    flex: 1;
+    display: none;
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+
+    @media (min-width: 992px) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+      animation: rotate 30s linear infinite;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  }
+
+  &__brand-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    max-width: 480px;
+
+    .logo {
+      font-size: 5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+
+    > p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 3rem;
+    }
+
+    .features {
+      text-align: left;
+
+      .feature {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 1rem 1.25rem;
+        border-radius: 1rem;
+        backdrop-filter: blur(10px);
+
+        .icon {
+          font-size: 2rem;
+          flex-shrink: 0;
+        }
+
+        h3 {
+          font-size: 1rem;
+          font-weight: 600;
+          margin-bottom: 0.25rem;
+        }
+
+        p {
+          font-size: 0.85rem;
+          opacity: 0.8;
+          margin: 0;
+        }
+      }
+    }
+
+    .countries {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+      span {
+        font-size: 2rem;
+        transition: transform 0.2s;
+
+        &:hover {
+          transform: scale(1.2);
+        }
+      }
+    }
+  }
+
+  &__form {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: #f8fafc;
+    min-height: 100vh;
+
+    @media (min-width: 480px) {
+      padding: 2rem;
+    }
+
+    @media (min-width: 992px) {
+      flex: 0 0 550px;
+      max-width: 550px;
+    }
+  }
+}

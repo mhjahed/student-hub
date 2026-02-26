@@ -1,0 +1,109 @@
+.footer {
+  background: #0f172a;
+  color: #94a3b8;
+  padding: 4rem 0 2rem;
+
+  &__container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+
+    @media (min-width: 768px) {
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+    }
+  }
+
+  &__brand {
+    p {
+      margin: 1rem 0 1.5rem;
+      line-height: 1.7;
+      max-width: 300px;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: white;
+    font-size: 1.35rem;
+    font-weight: 800;
+  }
+
+  &__social {
+    display: flex;
+    gap: 1rem;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: #1e293b;
+      border-radius: 0.5rem;
+      color: #94a3b8;
+      font-size: 1.1rem;
+      transition: all 0.2s;
+
+      &:hover {
+        background: #3b82f6;
+        color: white;
+      }
+    }
+  }
+
+  &__links {
+    h4 {
+      color: white;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    a {
+      display: block;
+      color: #94a3b8;
+      text-decoration: none;
+      padding: 0.5rem 0;
+      transition: color 0.2s;
+
+      &:hover {
+        color: #3b82f6;
+      }
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #1e293b;
+    text-align: center;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    p {
+      font-size: 0.9rem;
+    }
+  }
+
+  &__countries {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 1.25rem;
+  }
+}

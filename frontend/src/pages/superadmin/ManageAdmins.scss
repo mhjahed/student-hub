@@ -1,0 +1,132 @@
+.manage-admins-page {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 0.25rem;
+    }
+
+    p {
+      color: #64748b;
+      margin: 0;
+    }
+  }
+
+  .admins-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .admin-card {
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    &__header {
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 1px solid #f1f5f9;
+
+      .avatar {
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 600;
+        font-size: 1.1rem;
+      }
+
+      .info {
+        h3 {
+          font-size: 1.1rem;
+          margin: 0 0 0.25rem;
+          color: #0f172a;
+        }
+
+        .role {
+          display: flex;
+          align-items: center;
+          gap: 0.35rem;
+          font-size: 0.85rem;
+          color: #64748b;
+        }
+      }
+    }
+
+    &__body {
+      padding: 1.5rem;
+
+      .detail {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.75rem;
+        color: #475569;
+        font-size: 0.95rem;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        svg {
+          color: #94a3b8;
+        }
+      }
+    }
+
+    &__footer {
+      padding: 1rem 1.5rem;
+      background: #f8fafc;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .date {
+        font-size: 0.8rem;
+        color: #94a3b8;
+      }
+
+      .delete-btn {
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+        color: #ef4444;
+        font-size: 0.85rem;
+        font-weight: 500;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.35rem 0.75rem;
+        border-radius: 0.5rem;
+        transition: background 0.2s;
+
+        &:hover {
+          background: #fef2f2;
+        }
+      }
+    }
+  }
+}

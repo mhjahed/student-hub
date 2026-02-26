@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads (keep folder structure)
+uploads/*
+!uploads/.gitkeep
+!uploads/profiles/.gitkeep
+!uploads/blogs/.gitkeep
+!uploads/documents/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Build
+dist/
+build/
+
+# Misc
+*.swp
+*.swo
+.cache

@@ -1,0 +1,23 @@
+📦 Dependency Breakdown:
+Package	Purpose
+express	Web framework
+mongoose	MongoDB ODM
+dotenv	Environment variables
+cors	Cross-origin requests
+helmet	Security headers
+morgan	HTTP logging
+jsonwebtoken	JWT auth
+bcryptjs	Password hashing
+cookie-parser	Cookie handling
+express-validator	Input validation
+express-rate-limit	Rate limiting
+compression	Response compression
+multer	File uploads
+nodemailer	Email sending
+slugify	URL slugs
+colors	Console colors
+winston	Advanced logging
+express-async-handler	Async error handling
+hpp	HTTP parameter pollution
+xss-clean	XSS protection
+express-mongo-sanitize	NoSQL injection prevention

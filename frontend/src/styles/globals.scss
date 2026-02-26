@@ -1,0 +1,237 @@
+// ============================================
+// GLOBAL STUDENT PLATFORM - GLOBAL STYLES
+// ============================================
+
+// Import Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+// CSS Reset & Base
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  
+  @include xs {
+    font-size: 14px;
+  }
+}
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+  color: $secondary-800;
+  background-color: $secondary-50;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+// Headings
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-family-heading;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  color: $secondary-900;
+  margin-bottom: $spacing-4;
+}
+
+h1 { font-size: $font-size-4xl; }
+h2 { font-size: $font-size-3xl; }
+h3 { font-size: $font-size-2xl; }
+h4 { font-size: $font-size-xl; }
+h5 { font-size: $font-size-lg; }
+h6 { font-size: $font-size-base; }
+
+// Links
+a {
+  color: $primary-600;
+  text-decoration: none;
+  transition: color $transition-fast;
+  
+  &:hover {
+    color: $primary-700;
+  }
+}
+
+// Images
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// Lists
+ul, ol {
+  list-style: none;
+}
+
+// Buttons
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+// Inputs
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+// Selection
+::selection {
+  background: $primary-200;
+  color: $primary-900;
+}
+
+// Focus Visible
+:focus-visible {
+  outline: 2px solid $primary-500;
+  outline-offset: 2px;
+}
+
+// Scrollbar
+body {
+  @include custom-scrollbar(8px);
+}
+
+// Container
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 $spacing-4;
+  
+  @include md {
+    padding: 0 $spacing-6;
+  }
+}
+
+// Section
+.section {
+  padding: $spacing-16 0;
+  
+  @include xs {
+    padding: $spacing-10 0;
+  }
+}
+
+// Page Wrapper
+.page-wrapper {
+  min-height: 100vh;
+  @include flex-column;
+}
+
+// Main Content
+.main-content {
+  flex: 1;
+}
+
+// Utility Classes
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-primary { color: $primary-600; }
+.text-secondary { color: $secondary-600; }
+.text-success { color: $success-600; }
+.text-warning { color: $warning-600; }
+.text-error { color: $error-600; }
+
+.bg-primary { background-color: $primary-500; }
+.bg-secondary { background-color: $secondary-100; }
+.bg-success { background-color: $success-100; }
+.bg-warning { background-color: $warning-100; }
+.bg-error { background-color: $error-100; }
+
+.font-light { font-weight: $font-weight-light; }
+.font-normal { font-weight: $font-weight-normal; }
+.font-medium { font-weight: $font-weight-medium; }
+.font-semibold { font-weight: $font-weight-semibold; }
+.font-bold { font-weight: $font-weight-bold; }
+
+// Animations
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+// Gradient Backgrounds
+.gradient-primary {
+  background: linear-gradient(135deg, $primary-500, $primary-700);
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, $primary-600 0%, #7c3aed 100%);
+}
+
+.gradient-dark {
+  background: linear-gradient(135deg, $secondary-800, $secondary-900);
+}
+
+// Responsive Hide/Show
+.hide-mobile {
+  @include xs {
+    display: none !important;
+  }
+}
+
+.show-mobile {
+  display: none !important;
+  
+  @include xs {
+    display: block !important;
+  }
+}
+
+// Print Styles
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

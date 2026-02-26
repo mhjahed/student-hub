@@ -1,0 +1,128 @@
+# Create all directories
+mkdir config
+mkdir controllers
+mkdir models
+mkdir routes
+mkdir middlewares
+mkdir utils
+mkdir services
+mkdir logs
+mkdir uploads
+mkdir uploads\profiles
+mkdir uploads\blogs
+mkdir uploads\documents
+mkdir validations
+mkdir constants
+mkdir seeds
+
+# Create placeholder files
+type nul > server.js
+type nul > app.js
+type nul > config\db.js
+type nul > config\cloudinary.js
+type nul > config\email.js
+type nul > config\constants.js
+
+# Controllers
+type nul > controllers\authController.js
+type nul > controllers\userController.js
+type nul > controllers\countryController.js
+type nul > controllers\expenseController.js
+type nul > controllers\blogController.js
+type nul > controllers\universityController.js
+type nul > controllers\scholarshipController.js
+type nul > controllers\jobController.js
+type nul > controllers\chatController.js
+type nul > controllers\notificationController.js
+type nul > controllers\adminController.js
+type nul > controllers\superAdminController.js
+type nul > controllers\reportController.js
+type nul > controllers\analyticsController.js
+
+# Models
+type nul > models\User.js
+type nul > models\Country.js
+type nul > models\Expense.js
+type nul > models\ExpenseCategory.js
+type nul > models\Blog.js
+type nul > models\University.js
+type nul > models\Scholarship.js
+type nul > models\Job.js
+type nul > models\Message.js
+type nul > models\Conversation.js
+type nul > models\Notification.js
+type nul > models\Report.js
+type nul > models\SystemLog.js
+type nul > models\Feedback.js
+type nul > models\SavedItem.js
+
+# Routes
+type nul > routes\index.js
+type nul > routes\authRoutes.js
+type nul > routes\userRoutes.js
+type nul > routes\countryRoutes.js
+type nul > routes\expenseRoutes.js
+type nul > routes\blogRoutes.js
+type nul > routes\universityRoutes.js
+type nul > routes\scholarshipRoutes.js
+type nul > routes\jobRoutes.js
+type nul > routes\chatRoutes.js
+type nul > routes\notificationRoutes.js
+type nul > routes\adminRoutes.js
+type nul > routes\superAdminRoutes.js
+type nul > routes\reportRoutes.js
+type nul > routes\analyticsRoutes.js
+type nul > routes\uploadRoutes.js
+
+# Middlewares
+type nul > middlewares\authMiddleware.js
+type nul > middlewares\roleMiddleware.js
+type nul > middlewares\errorMiddleware.js
+type nul > middlewares\uploadMiddleware.js
+type nul > middlewares\validateMiddleware.js
+type nul > middlewares\rateLimitMiddleware.js
+type nul > middlewares\loggerMiddleware.js
+type nul > middlewares\countryMiddleware.js
+
+# Utils
+type nul > utils\apiResponse.js
+type nul > utils\apiError.js
+type nul > utils\apiFeatures.js
+type nul > utils\generateToken.js
+type nul > utils\sendEmail.js
+type nul > utils\logger.js
+type nul > utils\helpers.js
+type nul > utils\validators.js
+type nul > utils\dateUtils.js
+type nul > utils\currencyConverter.js
+
+# Services
+type nul > services\authService.js
+type nul > services\emailService.js
+type nul > services\analyticsService.js
+type nul > services\notificationService.js
+type nul > services\expenseService.js
+
+# Validations
+type nul > validations\authValidation.js
+type nul > validations\userValidation.js
+type nul > validations\expenseValidation.js
+type nul > validations\blogValidation.js
+
+# Constants
+type nul > constants\roles.js
+type nul > constants\countries.js
+type nul > constants\expenseCategories.js
+type nul > constants\statusCodes.js
+
+# Seeds
+type nul > seeds\countrySeed.js
+type nul > seeds\categorySeed.js
+type nul > seeds\adminSeed.js
+
+# Backend uploads gitkeep
+echo. > backend\uploads\.gitkeep
+echo. > backend\uploads\profiles\.gitkeep
+echo. > backend\uploads\blogs\.gitkeep
+echo. > backend\uploads\documents\.gitkeep
+echo. > backend\logs\.gitkeep

@@ -1,0 +1,273 @@
+PS C:\Users\Jahed\Pictures\global-student-platform\backend>  npm install -D nodemon concurrently jest supertest cross-env
+
+changed 1 package, and audited 788 packages in 7s
+
+69 packages are looking for funding
+  run `npm fund` for details
+
+30 vulnerabilities (9 moderate, 19 high, 2 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+
+PS C:\Users\Jahed\Pictures\global-student-platform> npm create vite@latest frontend -- --template react
+>> 
+
+> npx
+> create-vite frontend --template react
+
+│
+◇  Use Vite 8 beta (Experimental)?:
+│  Yes
+│
+◇  Install with npm and start now?
+│  Yes
+│
+◇  Scaffolding project in C:\Users\Jahed\Pictures\global-student-platform\frontend...
+│
+◇  Installing dependencies with npm...
+
+added 160 packages, and audited 161 packages in 50s
+
+36 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+│
+◇  Starting dev server...
+
+> frontend@0.0.0 dev
+> vite
+
+
+  VITE v8.0.0-beta.15  ready in 2173 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+PS C:\Users\Jahed\Pictures\global-student-platform> cd frontenpm install react-router-dom axios
+>> C:\Users\Jahed\Pictures\global-student-platform\frontend>
+
+added 27 packages, and audited 188 packages in 7s
+
+43 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install bootstrap react-bootstrap sass
+>> 
+
+added 34 packages, and audited 222 packages in 9s
+
+49 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install react-icons lucide-react @fortawesome/fontawesome-free
+>>
+
+added 3 packages, and audited 225 packages in 12s
+
+49 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install chart.js react-chartjs-2 recharts
+>>
+
+added 42 packages, and audited 267 packages in 13s
+
+51 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install framer-motion aos animate.css
+>>
+
+added 8 packages, and audited 275 packages in 4s
+
+51 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install date-fns moment
+>>
+
+added 2 packages, and audited 277 packages in 9s
+
+52 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install react-hook-form @hookform/resolvers yup
+>>
+
+added 7 packages, and audited 284 packages in 4s
+
+54 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install zustand @tanstack/react-query
+>>
+
+added 3 packages, and audited 287 packages in 5s
+
+56 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> npm install react-hot-toast react-loading-skeleton react-spinners
+>> npm install react-select react-datepicker react-dropzone
+>> npm install react-tooltip swiper
+>>
+>> # Utilities
+>> npm install clsx lodash js-cookie
+>>
+>> # Development Dependencies
+>> npm install -D @types/node eslint-plugin-react-hooks
+
+added 4 packages, and audited 291 packages in 3s
+
+56 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+added 43 packages, and audited 334 packages in 14s
+
+60 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+added 2 packages, and audited 336 packages in 4s
+
+61 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+added 2 packages, and audited 338 packages in 2s
+
+61 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+added 2 packages, and audited 340 packages in 1s
+
+61 packages are looking for funding
+  run `npm fund` for details
+
+4 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\Jahed\Pictures\global-student-platform\frontend> 
+
+PS C:\Users\Jahed\Pictures\global-student-platform> cd backend
+PS C:\Users\Jahed\Pictures\global-student-platform\backend> npm run dev
+>> 
+
+> global-student-platform-backend@1.0.0 dev
+> nodemon server.js
+
+[nodemon] 3.1.14
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node server.js`
+[dotenv@17.3.1] injecting env (21) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+C:\Users\Jahed\Pictures\global-student-platform\backend\middlewares\roleMiddleware.js:75
+const studentOnly = authorize(ROLES.STUDENT);
+                                    ^
+
+TypeError: Cannot read properties of undefined (reading 'STUDENT')
+    at Object.<anonymous> (C:\Users\Jahed\Pictures\global-student-platform\backend\middlewares\roleMiddleware.js:75:37)
+    at Module._compile (node:internal/modules/cjs/loader:1804:14)
+    at Object..js (node:internal/modules/cjs/loader:1936:10)
+    at Module.load (node:internal/modules/cjs/loader:1525:32)
+    at Module._load (node:internal/modules/cjs/loader:1327:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1548:12)
+    at require (node:internal/modules/helpers:152:16)
+    at Object.<anonymous> (C:\Users\Jahed\Pictures\global-student-platform\backend\routes\userRoutes.js:4:23)
+
+Node.js v24.13.1
+[nodemon] app crashed - waiting for file changes before starting...
+if these are not a big issue then we will move 

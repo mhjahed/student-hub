@@ -1,0 +1,215 @@
+.auth-page {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1rem;
+
+  @media (min-width: 768px) {
+    padding: 2rem;
+  }
+}
+
+.auth-card {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  width: 100%;
+
+  @media (min-width: 480px) {
+    padding: 2.5rem;
+  }
+
+  &--register {
+    max-width: 520px;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: 2rem;
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 0.5rem;
+
+      @media (min-width: 480px) {
+        font-size: 1.75rem;
+      }
+    }
+
+    p {
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+  }
+
+  &__form {
+    width: 100%;
+    margin-bottom: 1.5rem;
+
+    // Ensure all form elements take full width
+    > * {
+      width: 100%;
+    }
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: 100%;
+
+    @media (min-width: 480px) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    // Make sure inputs in row are full width
+    .input-group {
+      width: 100%;
+    }
+  }
+
+  &__options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    .forgot-link {
+      color: #3b82f6;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__terms {
+    margin-bottom: 1.5rem;
+
+    .checkbox {
+      span {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        
+        a {
+          color: #3b82f6;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+
+  &__footer {
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+
+    p {
+      color: #64748b;
+      font-size: 0.95rem;
+
+      a {
+        color: #3b82f6;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #64748b;
+      text-decoration: none;
+      font-weight: 500;
+
+      &:hover {
+        color: #3b82f6;
+      }
+    }
+  }
+
+  &__success {
+    text-align: center;
+    padding: 2rem 0;
+
+    .icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: #1e293b;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      color: #64748b;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+  }
+
+  &__demo {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 0.75rem;
+    text-align: center;
+
+    p {
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-bottom: 0.5rem;
+    }
+
+    code {
+      display: block;
+      font-size: 0.85rem;
+      color: #1e293b;
+      background: #e2e8f0;
+      padding: 0.25rem 0.5rem;
+      border-radius: 0.25rem;
+      margin: 0.25rem 0;
+      word-break: break-all;
+    }
+  }
+
+  // Checkbox styling
+  .checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    cursor: pointer;
+
+    input {
+      width: 18px;
+      height: 18px;
+      accent-color: #3b82f6;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    span {
+      font-size: 0.9rem;
+      color: #475569;
+    }
+  }
+}
